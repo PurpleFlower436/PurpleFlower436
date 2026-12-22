@@ -1,16 +1,41 @@
 ## Hi there 👋
 
-<!--
-**PurpleFlower436/PurpleFlower436** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What are you currently working on? 
 
-Here are some ideas to get you started:
+I am currently working on Pocket Triage which is a volunteer-led initiative focused on providing offline-first physical and mental first aid guidance for people in situations where medical support may be unavailable or delayed. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+The goal is to offer practical, easy-to-follow guidance that can help stabilize a situation until professional help becomes available. We are currently developing the web and mobile versions of Pocket Triage. 
+
+Just shipped the 25+ question FAQ page for Pocket Triage which spans first aid, mental wellness, offline use, accessibility, and user feedback. 
+
+###  Tech Stack :hammer_and_wrench: 
+
+## Languages: 
+![Python Badge](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java Badge](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) 
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)](#) 
+
+## Databases: 
+[![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?logo=sqlite&logoColor=white)](#) 
+
+## Frontend: 
+[![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white)](#)
+[![CSS](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff)](#) 
+[![React Native](https://img.shields.io/badge/React_Native-%2320232a.svg?logo=react&logoColor=%2361DAFB)](#) 
+
+## Tools:
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](#)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=github-actions&logoColor=white)](#) 
+[![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)](#) 
+
+## Project Showcase: 
+[![Pocket Triage ](https://img.shields.io/badge/🏥Pocket_Triage-FF2400?style=for-the-badge)](https://github.com/PurpleFlower436/pocket-triage-demo) 
+[![Catch or Treat ](https://img.shields.io/badge/Catch_or_Treat-2A52BE?style=for-the-badge)](https://github.com/PurpleFlower436/Catch-or-Treat) 
+[![Trivia Smackdown](https://img.shields.io/badge/🎮_Trivia_Smackdown-6A0DAD?style=for-the-badge)](https://github.com/PurpleFlower436/Trivia_Smackdown) 
+
+
+## GitHub Stats:
+[![PurpleFlower436's GitHub stats](https://github-stats-extended.vercel.app/api?username=PurpleFlower436)](https://github.com/stats-organization/github-stats-extended) 
+
+## Top Languages:
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=PurpleFlower436)](https://github.com/stats-organization/github-stats-extended)
